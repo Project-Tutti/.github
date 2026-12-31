@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Project-Tutti/.github/main/profile/assets/tutti-icon-dark.png">
+  <img src="https://raw.githubusercontent.com/Project-Tutti/.github/main/profile/assets/tutti-icon-light.png" width="100" alt="Tutti 아이콘">
+</picture>
+
 # 🎼 Tutti
 
 **내 곡에 어울리는 악기 파트를 만들어 주는 AI 생성 서비스**
